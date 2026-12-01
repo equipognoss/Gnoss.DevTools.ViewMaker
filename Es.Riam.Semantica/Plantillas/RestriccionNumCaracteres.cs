@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Es.Riam.Semantica
+namespace Es.Riam.Semantica.Plantillas
 {
     /// <summary>
     /// Restricción del número de caracteres de una propiedad.

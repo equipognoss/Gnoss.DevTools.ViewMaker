@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Es.Riam.Semantica
+namespace Es.Riam.Semantica.Plantillas
 {
     /// <summary>
     /// Imagén miniatura para un propiedad de tipo imagen.
