@@ -267,7 +267,8 @@ namespace Gnoss.DevTools.ViewMaker.Areas.Gnoss.DevTools.ViewMaker.Controllers
             JsonSerializerSettings jsonSerializerSettingsSimple = new JsonSerializerSettings
             {
                 TypeNameHandling = TypeNameHandling.All,
-                TypeNameAssemblyFormat = System.Runtime.Serialization.Formatters.FormatterAssemblyStyle.Full
+                TypeNameAssemblyFormat = System.Runtime.Serialization.Formatters.FormatterAssemblyStyle.Full,
+                SerializationBinder = VersionTolerantSerializationBinder.Instance
             };
             //proyectoSeleccionado = "testing3";
             Dictionary<string, object> ViewDataDeserializado1 = JsonConvert.DeserializeObject<Dictionary<string, object>>(jsonViewData, jsonSerializerSettingsSimple);
@@ -385,6 +386,7 @@ namespace Gnoss.DevTools.ViewMaker.Areas.Gnoss.DevTools.ViewMaker.Controllers
                         TypeNameHandling = TypeNameHandling.All,
                         MaxDepth = 128,
                         MetadataPropertyHandling = MetadataPropertyHandling.ReadAhead,
+                        SerializationBinder = VersionTolerantSerializationBinder.Instance,
                         Error = (sender, args) =>
                         {
                             Console.WriteLine($"Error: {args.ErrorContext.Error.Message}");
